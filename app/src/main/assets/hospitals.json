@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "district": "Tumakuru",
+    "name": "District Hospital Tumkur",
+    "location": "Ashoka Road",
+    "phone": "0816 227 8211"
+  },
+  {
+    "id": "2",
+    "district": "Mysuru",
+    "name": "JSS Hospital",
+    "location": "Ramanuja Road",
+    "phone": "0821 233 5555"
+  },
+  {
+    "id": "3",
+    "district": "Bengaluru",
+    "name": "Victoria Hospital",
+    "location": "K.R. Market",
+    "phone": "080 2670 1150"
+  },
+  {
+    "id": "4",
+    "district": "Mandya",
+    "name": "Mandya Institute of Medical Sciences",
+    "location": "M.C. Road",
+    "phone": "08232 233 333"
+  },
+  {
+    "id": "5",
+    "district": "Hassan",
+    "name": "Hassan Institute of Medical Sciences",
+    "location": "Hassan Bus Stand Road",
+    "phone": "08172 231 699"
+  },
+  {
+    "id": "6",
+    "district": "Tumakuru",
+    "name": "Sridevi Hospital",
+    "location": "Sira Road",
+    "phone": "0816 221 2211"
+  }
+]

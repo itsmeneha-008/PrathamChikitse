@@ -1,0 +1,266 @@
+[
+  {
+    "id": "1",
+    "icon": "🐍",
+    "title_en": "Snake Bite",
+    "title_kn": "ಹಾವು ಕಡಿತ",
+    "steps_en": [
+      "Keep the person calm and still.",
+      "Remove jewelry/tight clothing before swelling.",
+      "Position limb at or below heart level.",
+      "Clean wound with soap and water.",
+      "Get to a hospital immediately."
+    ],
+    "steps_kn": [
+      "ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿ ಮತ್ತು ಸ್ತಬ್ಧವಾಗಿರಿಸಿ.",
+      "ಊತಕ್ಕೂ ಮೊದಲು ಆಭರಣಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+      "ಅಂಗವನ್ನು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗಿರಿಸಿ.",
+      "ಗಾಯವನ್ನು ಸಾಬೂನಿನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+      "ತಕ್ಷಣ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದೊಯ್ಯಿರಿ."
+    ],
+    "dos_en": ["Keep limb immobile", "Recall snake appearance", "Note bite time", "Remove rings", "Keep patient warm"],
+    "dos_kn": ["ಅಂಗ ಅಲುಗಾಡದಂತೆ ಇರಿಸಿ", "ಹಾವಿನ ಗುರುತು ನೆನಪಿಡಿ", "ಸಮಯ ಗುರುತಿಸಿ", "ಉಂಗುರ ತೆಗೆಯಿರಿ", "ಬೆಚ್ಚಗಿರಿಸಿ"],
+    "donts_en": ["Don't suck venom", "Don't cut wound", "Don't use ice", "Don't give alcohol", "Don't let them walk"],
+    "donts_kn": ["ವಿಷ ಹೀಬಾರದು", "ಗಾಯ ಕತ್ತರಿಸಬೇಡಿ", "ಐಸ್ ಬಳಸಬೇಡಿ", "ಮದ್ಯ ನೀಡಬೇಡಿ", "ನಡೆಯಲು ಬಿಡಬೇಡಿ"]
+  },
+  {
+    "id": "2",
+    "icon": "❤️",
+    "title_en": "Heart Attack",
+    "title_kn": "ಹೃದಯಾಘಾತ",
+    "steps_en": [
+      "Sit the person down and rest.",
+      "Call 108 immediately.",
+      "Loosen tight clothing.",
+      "Ask about chest pain medication.",
+      "Start CPR if unconscious."
+    ],
+    "steps_kn": [
+      "ಕುಳಿತುಕೊಳ್ಳಲು ಮತ್ತು ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಹೇಳಿ.",
+      "ತಕ್ಷಣ 108 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+      "ಬಟ್ಟೆ ಸಡಿಲಗೊಳಿಸಿ.",
+      "ಹಳೆಯ ಔಷಧಿ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ.",
+      "ಪ್ರಜ್ಞೆ ತಪ್ಪಿದ್ದರೆ ಸಿಪಿಆರ್ ಮಾಡಿ."
+    ],
+    "dos_en": ["Keep them sitting", "Help them stay calm", "Monitor breathing", "Give aspirin if not allergic", "Stay with them"],
+    "dos_kn": ["ಆರಾಮವಾಗಿ ಕುಳ್ಳಿರಿಸಿ", "ಶಾಂತವಾಗಿರಲಿ", "ಉಸಿರಾಟ ಗಮನಿಸಿ", "ಆಸ್ಪಿರಿನ್ ನೀಡಿ", "ಜೊತೆಯಲ್ಲೇ ಇರಿ"],
+    "donts_en": ["Don't let them walk", "Don't give water/food", "Don't wait for relief", "Don't panic", "Don't leave alone"],
+    "donts_kn": ["ನಡೆಯಲು ಬಿಡಬೇಡಿ", "ನೀರು/ಆಹಾರ ಬೇಡ", "ಸುಧಾರಿಸಲಿ ಎಂದು ಕಾಯಬೇಡಿ", "ಹೆದರಬೇಡಿ", "ಒಂಟಿಯಾಗಿ ಬಿಡಬೇಡಿ"]
+  },
+  {
+    "id": "7",
+    "icon": "🫀",
+    "title_en": "CPR",
+    "title_kn": "ಸಿಪಿಆರ್ (ಪುನರುಜ್ಜೀವನ)",
+    "steps_en": [
+      "Check responsiveness.",
+      "Call 108.",
+      "Push hard and fast on center of chest.",
+      "Allow chest to recoil fully.",
+      "Continue until help arrives."
+    ],
+    "steps_kn": [
+      "ಪ್ರತಿಕ್ರಿಯೆ ಪರೀಕ್ಷಿಸಿ.",
+      "108 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+      "ಎದೆಯ ಮೇಲೆ ವೇಗವಾಗಿ ಒತ್ತಿರಿ.",
+      "ಎದೆ ಹಿಂದಕ್ಕೆ ಬರಲು ಬಿಡಿ.",
+      "ನಿಲ್ಲಿಸದೆ ಮುಂದುವರಿಸಿ."
+    ],
+    "dos_en": ["Push 2 inches deep", "Push vertically", "100-120 per minute", "Use body weight", "Keep arms straight"],
+    "dos_kn": ["2 ಇಂಚು ಆಳಕ್ಕೆ ಒತ್ತಿರಿ", "ನೇರವಾಗಿ ಒತ್ತಿರಿ", "ನಿಮಿಷಕ್ಕೆ 100-120 ಬಾರಿ", "ದೇಹದ ತೂಕ ಬಳಸಿ", "ಕೈ ನೇರವಾಗಿರಲಿ"],
+    "donts_en": ["Don't lean on chest", "Don't stop compressions", "Don't fear broken ribs", "Don't bend elbows", "Don't stop until help comes"],
+    "donts_kn": ["ಎದೆಯ ಮೇಲೆ ವಾಲಬೇಡಿ", "ಒತ್ತುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಡಿ", "ಪಕ್ಕೆಲುಬು ಮುರಿಯುವ ಭಯ ಬೇಡ", "ಮೊಣಕೈ ಬಗ್ಗಿಸಬೇಡಿ", "ಸಹಾಯ ಬರುವವರೆಗೆ ನಿಲ್ಲಿಸಬೇಡಿ"]
+  },
+  {
+    "id": "13",
+    "icon": "🧠",
+    "title_en": "Stroke",
+    "title_kn": "ಪಾರ್ಶ್ವವಾಯು (Stroke)",
+    "steps_en": [
+      "Check F.A.S.T (Face, Arms, Speech, Time).",
+      "Call 108 immediately.",
+      "Lay them on their side.",
+      "Note the pulse and time.",
+      "Keep airway clear."
+    ],
+    "steps_kn": [
+      "F.A.S.T ಪರೀಕ್ಷಿಸಿ.",
+      "ತಕ್ಷಣ 108 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+      "ಒಂದು ಬದಿಗೆ ಮಲಗಿಸಿ.",
+      "ನಾಡಿತಡಿತ ಮತ್ತು ಸಮಯ ಗಮನಿಸಿ.",
+      "ಉಸಿರಾಟ ಸರಿಯಾಗಿರಲಿ."
+    ],
+    "dos_en": ["Act fast", "Keep head slightly raised", "Loosen clothing", "Note exact start time", "Stay calm"],
+    "dos_kn": ["ವೇಗವಾಗಿ ಪ್ರತಿಕ್ರಿಯಿಸಿ", "ತಲೆ ಸ್ವಲ್ಪ ಎತ್ತರಿಸಿರಿ", "ಬಟ್ಟೆ ಸಡಿಲಗೊಳಿಸಿ", "ಪ್ರಾರಂಭದ ಸಮಯ ಗುರುತಿಸಿ", "ಶಾಂತವಾಗಿರಿ"],
+    "donts_en": ["Don't give aspirin", "Don't give food/water", "Don't let them sleep", "Don't drive yourself", "Don't wait and watch"],
+    "donts_kn": ["ಆಸ್ಪಿರಿನ್ ನೀಡಬೇಡಿ", "ಆಹಾರ/ನೀರು ಬೇಡ", "ನಿದ್ರೆ ಮಾಡಿಸಬೇಡಿ", "ನೀವೇ ಓಡಿಸಬೇಡಿ", "ಕಾಯಬೇಡಿ"]
+  },
+  {
+    "id": "14",
+    "icon": "🫁",
+    "title_en": "Asthma Attack",
+    "title_kn": "ಆಸ್ತಮಾ ದಾಳಿ",
+    "steps_en": [
+      "Sit the person upright.",
+      "Help with reliever inhaler.",
+      "Loosen tight clothing around neck.",
+      "Encourage slow breathing.",
+      "Call 108 if symptoms worsen."
+    ],
+    "steps_kn": [
+      "ನೇರವಾಗಿ ಕುಳ್ಳಿರಿಸಿ.",
+      "ಇನ್ಹೇಲರ್ ಬಳಸಲು ಸಹಾಯ ಮಾಡಿ.",
+      "ಬಟ್ಟೆ ಸಡಿಲಗೊಳಿಸಿ.",
+      "ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಲು ಹೇಳಿ.",
+      "ಹೆಚ್ಚಾದರೆ 108 ಕ್ಕೆ ಕರೆ ಮಾಡಿ."
+    ],
+    "dos_en": ["Keep calm", "Stay upright", "Use spacer if available", "Stay away from triggers", "Take 1 puff every 30-60s"],
+    "dos_kn": ["ಶಾಂತವಾಗಿರಿ", "ನೇರವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಿ", "ಪ್ರಚೋದಕಗಳಿಂದ ದೂರವಿಡಿ", "30-60 ಸೆಕೆಂಡಿಗೆ ಒಂದು ಪಫ್"],
+    "donts_en": ["Don't lie down", "Don't panic", "Don't ignore the attack", "Don't use empty inhaler", "Don't force to exercise"],
+    "donts_kn": ["ಮಲಗಬೇಡಿ", "ಬಹದರಬೇಡಿ", "ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ", "ಖಾಲಿ ಇನ್ಹೇಲರ್ ಬಳಸಬೇಡಿ"]
+  },
+  {
+    "id": "6",
+    "icon": "⚡",
+    "title_en": "Electric Shock",
+    "title_kn": "ವಿದ್ಯುತ್ ಆಘಾತ",
+    "steps_en": [
+      "Do NOT touch the person directly.",
+      "Turn off the power source.",
+      "Move source away with wood/plastic.",
+      "Check breathing and pulse.",
+      "Treat burns and call 108."
+    ],
+    "steps_kn": [
+      "ವ್ಯಕ್ತಿಯನ್ನು ನೇರವಾಗಿ ಮುಟ್ಟಬೇಡಿ.",
+      "ವಿದ್ಯುತ್ ಮೂಲವನ್ನು ಆಫ್ ಮಾಡಿ.",
+      "ಮರ/ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಸಿ ದೂರ ಸರಿಸಿ.",
+      "ಉಸಿರಾಟ ಪರೀಕ್ಷಿಸಿ.",
+      "ಗಾಯಗಳಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಿ."
+    ],
+    "dos_en": ["Ensure your own safety", "Call 108", "Cover burns with clean dressing", "Lay person flat", "Elevate legs"],
+    "dos_kn": ["ಸುರಕ್ಷತೆ ಖಚಿತಪಡಿಸಿ", "108 ಗೆ ಕರೆ ಮಾಡಿ", "ಸುಟ್ಟ ಗಾಯ ಮುಚ್ಚಿ", "ಮಲಗಿಸಿ", "ಕಾಲುಗಳನ್ನು ಎತ್ತರಿಸಿ"],
+    "donts_en": ["Don't touch with bare hands", "Don't use water on source", "Don't get close to high voltage", "Don't move person unnecessarily", "Don't apply ointments"],
+    "donts_kn": ["ಬರಿಗೈಲಿ ಮುಟ್ಟಬೇಡಿ", "ನೀರು ಬಳಸಬೇಡಿ", "ಅಗತ್ಯವಿಲ್ಲದೆ ಅಲುಗಾಡಿಸಬೇಡಿ", "ಮುಲಾಮು ಹಚ್ಚಬೇಡಿ"]
+  },
+  {
+    "id": "11",
+    "icon": "🍭",
+    "title_en": "Diabetes (Sugar)",
+    "title_kn": "ಮಧುಮೇಹ (ಶುಗರ್)",
+    "steps_en": [
+      "Check if conscious.",
+      "Give sugar/fruit juice if Low Sugar.",
+      "If unconscious, call 108.",
+      "Do NOT give insulin to unconscious person.",
+      "Monitor until recovery."
+    ],
+    "steps_kn": [
+      "ಪ್ರಜ್ಞೆ ಇದೆಯೇ ಪರೀಕ್ಷಿಸಿ.",
+      "ಶುಗರ್ ಕಡಿಮೆಯಿದ್ದರೆ ಸಕ್ಕರೆ ನೀಡಿ.",
+      "ಸಹಾಯಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+      "ಪ್ರಜ್ಞೆ ತಪ್ಪಿದವರಿಗೆ ಇನ್ಸುಲಿನ್ ಬೇಡ.",
+      "ಚೇತರಿಸಿಕೊಳ್ಳುವವರೆಗೆ ಗಮನಿಸಿ."
+    ],
+    "dos_en": ["Give quick sugar source", "Sit them down", "Help them take glucose", "Wait 15 mins to retest", "Stay with them"],
+    "dos_kn": ["ತಕ್ಷಣ ಸಕ್ಕರೆ ನೀಡಿ", "ಕುಳ್ಳಿರಿಸಿ", "ಗ್ಲೂಕೋಸ್ ನೀಡಿ", "ಜೊತೆಯಲ್ಲಿ ಇರಿ"],
+    "donts_en": ["Don't give insulin", "Don't force fluids to unconscious", "Don't ignore trembling/sweating", "Don't leave them alone", "Don't let them drive"],
+    "donts_kn": ["ಇನ್ಸುಲಿನ್ ನೀಡಬೇಡಿ", "ಬಲವಂತವಾಗಿ ಕುಡಿಸಬೇಡಿ", "ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ", "ಒಂಟಿಯಾಗಿ ಬಿಡಬೇಡಿ"]
+  },
+  {
+    "id": "5",
+    "icon": "🦴",
+    "title_en": "Fracture",
+    "title_kn": "ಮೂಳೆ ಮುರಿತ",
+    "steps_en": [
+      "Stop any bleeding.",
+      "Immobilize the injured part.",
+      "Apply split/sling support.",
+      "Avoid moving the bone.",
+      "Get medical help."
+    ],
+    "steps_kn": [
+      "ರಕ್ತಸ್ರಾವ ನಿಲ್ಲಿಸಿ.",
+      "ಅಲುಗಾಡದಂತೆ ಇರಿಸಿ.",
+      "ಬೆಂಬಲಕ್ಕೆ ಸ್ಲಿಂಗ್ ಬಳಸಿ.",
+      "ಮೂಳೆ ಮರುಹೊಂದಿಸಲು ಹೋಗಬೇಡಿ.",
+      "ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ."
+    ],
+    "dos_en": ["Keep injured part still", "Apply ice for swelling", "Protect the area", "Be gentle", "Elevate if possible"],
+    "dos_kn": ["ಭಾಗ ಸ್ಥಿರವಾಗಿರಿಸಿ", "ಐಸ್ ಹಚ್ಚಿ", "ರಕ್ಷಿಸಿ", "ನಿಧಾನಕ್ಕೆ ಇರಿ"],
+    "donts_en": ["Don't try to realign", "Don't massage the area", "Don't move unnecessarily", "Don't let them walk on it", "Don't push back protruding bone"],
+    "donts_kn": ["ಹೆಚ್ಚು ನಡೆಸಬೇಡಿ", "ಮಸಾಜ್ ಮಾಡಬೇಡಿ", "ಮೂಳೆ ತಳ್ಳಬೇಡಿ"]
+  },
+  {
+    "id": "10",
+    "icon": "🩸",
+    "title_en": "Bleeding",
+    "title_kn": "ರಕ್ತಸ್ರಾವ",
+    "steps_en": [
+      "Wash hands before helping.",
+      "Apply direct pressure with clean cloth.",
+      "Elevate the wound.",
+      "Don't remove soaked bandages.",
+      "Seek emergency aid."
+    ],
+    "steps_kn": [
+      "ಕೈ ತೊಳೆಯಿರಿ.",
+      "ನೇರವಾಗಿ ಒತ್ತಡ ಹೇರಿ.",
+      "ಗಾಯದ ಭಾಗ ಎತ್ತರಿಸಿ.",
+      "ರಕ್ತವಾದ ಬಟ್ಟೆ ತೆಗೆಯಬೇಡಿ.",
+      "ಸಹಾಯ ಪಡೆಯಿರಿ."
+    ],
+    "dos_en": ["Keep pressure firm", "Stay calm", "Clean skin around wound", "Use sterile dressing", "Monitor for shock"],
+    "dos_kn": ["ಸ್ಥಿರವಾಗಿ ಒತ್ತಿ", "ಶಾಂತವಾಗಿರಿ", "ಸುತ್ತಲಿನ ಭಾಗ ಸ್ವಚ್ಛಗೊಳಿಸಿ"],
+    "donts_en": ["Don't remove deep objects", "Don't use loose dressings", "Don't use tourniquet unnecessarily", "Don't give medication", "Don't apply pressure to head injury"],
+    "donts_kn": ["ಆಳವಾದ ವಸ್ತು ತೆಗೆಯಬೇಡಿ", "ಟೂರ್ನಿಕೆಟ್ ಬೇಡ", "ಔಷಧಿ ನೀಡಬೇಡಿ"]
+  },
+  {
+    "id": "12",
+    "icon": "💫",
+    "title_en": "Fainting",
+    "title_kn": "ಮೂರ್ಛೆ ಹೋಗುವುದು",
+    "steps_en": [
+      "Catch person to prevent fall.",
+      "Lay them flat on their back.",
+      "Elevate legs about 12 inches.",
+      "Loosen clothing.",
+      "Check for breathing."
+    ],
+    "steps_kn": [
+      "ಬೀಳದಂತೆ ಹಿಡಿಯಿರಿ.",
+      "ಪುಟ್ಟದಾಗಿ ಮಲಗಿಸಿ.",
+      "ಕಾಲುಗಳನ್ನು ಎತ್ತರಿಸಿ.",
+      "ಬಟ್ಟೆ ಸಡಿಲಗೊಳಿಸಿ.",
+      "ಉಸಿರಾಟ ಪರೀಕ್ಷಿಸಿ."
+    ],
+    "dos_en": ["Provide fresh air", "Keep warm", "Turn head to side if vomiting", "Stay with them", "Reassure them"],
+    "dos_kn": ["ಗಾಳಿ ಬರುವಂತೆ ನೋಡಿ", "ಬೆಚ್ಚಗಿರಿಸಿ", "ಜೊತೆಗೆ ಇರಿ", "ಧೈರ್ಯ ತುಂಬಿ"],
+    "donts_en": ["Don't give water immediately", "Don't splash water on face", "Don't let them get up quickly", "Don't slap or shake", "Don't let them drive home"],
+    "donts_kn": ["ತಕ್ಷಣ ನೀರು ಬೇಡ", "ಮುಖಕ್ಕೆ ನೀರು ಎರಚಬೇಡಿ", "ತಕ್ಷಣ ಎದ್ದು ಕೂರಬೇಡಿ"]
+  },
+  {
+    "id": "15",
+    "icon": "🤢",
+    "title_en": "Gastric Pain",
+    "title_kn": "ಗ್ಯಾಸ್ಟ್ರಿಕ್ ನೋವು",
+    "steps_en": [
+      "Sit upright or lean forward.",
+      "Sip warm water or ginger tea.",
+      "Avoid large meals.",
+      "Check for chest pain radiation.",
+      "Stay in comfortable position."
+    ],
+    "steps_kn": [
+      "ನೇರವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಿ.",
+      "ಬಿಸಿ ನೀರು ಅಥವಾ ಶುಂಠಿ ಟೀ ಕುಡಿಯಿರಿ.",
+      "ಹೆಚ್ಚು ಊಟ ಬೇಡ.",
+      "ಎದೆನೋವು ಇದೆಯೇ ಗಮನಿಸಿ.",
+      "ಆರಾಮವಾಗಿರಿ."
+    ],
+    "dos_en": ["Eat slowly", "Upright posture", "Drink ginger water", "Walk gently", "Rest well"],
+    "dos_kn": ["ನಿಧಾನಕ್ಕೆ ಊಟ ಮಾಡಿ", "ನೇರವಾಗಿ ಕೂರಿ", "ಶುಂಠಿ ನೀರು ಕುಡಿಯಿರಿ"],
+    "donts_en": ["No spicy food", "No lying flat after eating", "No heavy exercise", "No alcohol/smoking", "No cold drinks"],
+    "donts_kn": ["ಖಾರ ಬೇಡ", "ತಿಂದ ತಕ್ಷಣ ಮಲಗಬೇಡಿ", "ಹೆಚ್ಚಿನ ವ್ಯಾಯಾಮ ಬೇಡ"]
+  }
+]
